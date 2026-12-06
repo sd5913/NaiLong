@@ -92,3 +92,13 @@ The playable build also scores the neighbor's tea visit and completion of the co
 ## Run Locally
 
 From the repository root, run `python3 -m http.server 5188 --bind 127.0.0.1` and open [localhost:5188](http://127.0.0.1:5188/). The game runs directly in the browser with the bundled Three.js library. Run `npm test` to execute the automated checks.
+
+## Tools and Workflow
+
+| Tool | How we used it |
+| --- | --- |
+| **Codex** | Prototyped and refined the game concept and mechanics, tested and tuned the player-type scoring system, and helped develop and refine interactive levels and create selected art assets. |
+| **Three.js** | Built the browser game's rendering architecture and particle system. |
+| **FigJam** | Brought project notes and design ideas together on a shared board for team discussion and coordination. |
+| **Adobe Illustrator** | Drew vector level maps to plan and communicate level layouts. |
+| **Procreate** | Painted game art, including the illustrated world maps and scenery. |
